@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — What I Eat</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #FAFAF8;
+      color: #1A1A18;
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+      line-height: 1.7;
+    }
+
+    header { margin-bottom: 48px; }
+
+    .wordmark {
+      font-size: 18px;
+      font-weight: 300;
+      letter-spacing: -0.3px;
+      color: #1A1A18;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: #6B6B65;
+    }
+
+    section { margin-top: 40px; }
+
+    h2 {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #A0A09A;
+      margin-bottom: 16px;
+    }
+
+    p { margin-bottom: 16px; font-size: 15px; color: #3A3A38; }
+
+    ul {
+      margin: 0 0 16px 0;
+      padding-left: 20px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: #3A3A38;
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: #F0FFF4;
+      border-left: 3px solid #22c55e;
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 24px 0;
+      font-size: 14px;
+      color: #2D6A4F;
+      font-weight: 500;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    th {
+      text-align: left;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #A0A09A;
+      padding: 8px 12px 8px 0;
+      border-bottom: 1px solid #E8E8E4;
+    }
+
+    td {
+      padding: 12px 12px 12px 0;
+      border-bottom: 1px solid #F0F0EC;
+      color: #3A3A38;
+      vertical-align: top;
+    }
+
+    td:first-child { font-weight: 500; color: #1A1A18; width: 35%; }
+
+    a { color: #1A1A18; text-decoration: underline; }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid #E8E8E4;
+      font-size: 13px;
+      color: #A0A09A;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wordmark">what i eat.</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: May 2026 &nbsp;·&nbsp; Effective immediately</p>
+  </header>
+
+  <div class="highlight">
+    The short version: we don't collect your personal data. Scan history lives on your device. We never sell, share, or analyse anything about you.
+  </div>
+
+  <!-- ── 1. What we collect ─────────────────────────────────────────── -->
+  <section>
+    <h2>What we collect</h2>
+    <p>
+      Almost nothing. Here's the complete list of data that touches our servers
+      when you use What I Eat:
+    </p>
+    <ul>
+      <li>
+        <strong>Barcode numbers</strong> — sent to our scoring server to look up a product.
+        We don't log which barcodes you scan or associate them with you in any way.
+      </li>
+      <li>
+        <strong>Photos of ingredient labels</strong> — sent to our server for OCR processing
+        when you photograph a product not in our database. Photos are processed in memory
+        and immediately discarded. We never store your photos.
+      </li>
+      <li>
+        <strong>Error reports</strong> — if you submit a data error via the app, we receive
+        the barcode, product name, issue type, and any details you write. No name or
+        account is attached.
+      </li>
+    </ul>
+    <p>
+      <strong>Scan history, health profile, and preferences</strong> are stored entirely
+      on your device using local storage. They never leave your phone unless you
+      uninstall the app, in which case they are deleted.
+    </p>
+  </section>
+
+  <!-- ── 2. What we don't collect ──────────────────────────────────── -->
+  <section>
+    <h2>What we don't collect</h2>
+    <ul>
+      <li>No account. No sign-up. No email address.</li>
+      <li>No location data.</li>
+      <li>No device identifiers or advertising IDs.</li>
+      <li>No analytics or behavioural tracking.</li>
+      <li>No crash reporting SDKs (no Firebase, no Sentry, no Mixpanel).</li>
+      <li>No third-party advertising.</li>
+      <li>No cookies (it's a native app).</li>
+    </ul>
+  </section>
+
+  <!-- ── 3. Third-party services ────────────────────────────────────── -->
+  <section>
+    <h2>Third-party services we use</h2>
+    <table>
+      <tr>
+        <th>Service</th>
+        <th>Purpose</th>
+        <th>Data shared</th>
+      </tr>
+      <tr>
+        <td>Open Food Facts</td>
+        <td>Product database (openfoodfacts.org). Open, CC BY-SA licensed.</td>
+        <td>Barcode number, to fetch product data. No user data.</td>
+      </tr>
+      <tr>
+        <td>Anthropic Claude</td>
+        <td>OCR — reads ingredient labels you photograph.</td>
+        <td>The photo you take. Not retained after processing per Anthropic's API policy.</td>
+      </tr>
+      <tr>
+        <td>Cloudflare Workers</td>
+        <td>Hosts our scoring server.</td>
+        <td>Barcode number and any query parameters. Standard server logs (IP, timestamp) subject to Cloudflare's privacy policy, retained briefly.</td>
+      </tr>
+      <tr>
+        <td>Supabase</td>
+        <td>Product and brand database.</td>
+        <td>Barcode lookups. No user data stored in Supabase.</td>
+      </tr>
+    </table>
+    <p>
+      None of these services receive your name, email, health profile, or scan history.
+    </p>
+  </section>
+
+  <!-- ── 4. Health profile ──────────────────────────────────────────── -->
+  <section>
+    <h2>Your health profile</h2>
+    <p>
+      If you set up a health profile (diabetes, lactose intolerance, IBS, etc.),
+      those preferences are stored only on your device. When you scan a product,
+      your active profile flags are sent to our scoring server as a query parameter
+      (e.g. <code>?profile=diabetes</code>) so we can personalise the score.
+      We don't log or store these flags on our servers.
+    </p>
+  </section>
+
+  <!-- ── 5. Children ────────────────────────────────────────────────── -->
+  <section>
+    <h2>Children</h2>
+    <p>
+      What I Eat is rated 4+ and does not knowingly collect any information from
+      children under 13. The app contains no features that require or encourage
+      sharing personal information.
+    </p>
+  </section>
+
+  <!-- ── 6. Your rights ─────────────────────────────────────────────── -->
+  <section>
+    <h2>Your rights and controls</h2>
+    <ul>
+      <li>
+        <strong>Delete scan history</strong> — go to Settings → Clear scan history.
+        All local data is permanently removed from your device.
+      </li>
+      <li>
+        <strong>Delete health profile</strong> — go to Settings → Health profile →
+        disable all flags and save. Or uninstall the app.
+      </li>
+      <li>
+        <strong>Request data deletion</strong> — since we don't store personal data,
+        there is nothing to delete on our end. If you submitted an error report and
+        want it removed, email us and we'll delete it.
+      </li>
+    </ul>
+  </section>
+
+  <!-- ── 7. Changes ─────────────────────────────────────────────────── -->
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>
+      If we ever change what data we collect or how we use it, we'll update this
+      page and note the date at the top. We'll also notify you in the app if the
+      changes are material.
+    </p>
+  </section>
+
+  <!-- ── 8. Contact ─────────────────────────────────────────────────── -->
+  <section>
+    <h2>Contact us</h2>
+    <p>
+      Questions about privacy? Write to us at
+      <a href="mailto:privacy@whatieat.in">privacy@whatieat.in</a>.
+      We'll respond within 5 business days.
+    </p>
+  </section>
+
+  <footer>
+    <p>What I Eat &nbsp;·&nbsp; Made in India &nbsp;·&nbsp; <a href="mailto:privacy@whatieat.in">privacy@whatieat.in</a></p>
+  </footer>
+
+</body>
+</html>
